@@ -3739,7 +3739,17 @@
 		)
 		(uuid "af8a6de3-eb58-4f8f-9fa0-52f7ba6b7366")
 	)
-	(text "1. ENTRADA USB-C Y PROTECCIÓN ESD"
+	(text "ESP32-C3 Minimal Board"
+		(exclude_from_sim no)
+		(at 199.39 189.738 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "094daaf7-aeb4-47a4-895a-3cbe3ee37ccd")
+	)
+	(text "1. USB-C INPUT AND ESD PROTECTION"
 		(exclude_from_sim no)
 		(at 98.298 100.33 0)
 		(effects
@@ -3749,7 +3759,7 @@
 		)
 		(uuid "96b376e4-406e-42eb-ad0f-257c3bc767a9")
 	)
-	(text "3. MICROCONTROLADOR ESP32-C3-MINI-1"
+	(text "3. ESP32-C3-MINI-1 MICROCONTROLLER"
 		(exclude_from_sim no)
 		(at 258.826 136.652 0)
 		(effects
@@ -3759,7 +3769,7 @@
 		)
 		(uuid "dc8ff6be-40d4-48be-afdf-6467843fe01d")
 	)
-	(text "2. REGULACIÓN 5V -> 3.3V (LDO)"
+	(text "2. 5V → 3.3V REGULATION (LDO)"
 		(exclude_from_sim no)
 		(at 101.6 133.604 0)
 		(effects
