@@ -1,0 +1,16 @@
+Reference,Qty,Value,Footprint,Manufacturer,MPN,Datasheet
+"C1,C5",2,100nF,C_0603_1608Metric,,,
+"C2,C3,C7",3,1uF,C_0603_1608Metric,,,
+"C4,C6",2,10uF,C_0603_1608Metric,,,
+D1,1,LED,LED_0603_1608Metric,,,
+J1,1,USB_C,USB_C_Receptacle_HRO_TYPE-C-31-M-12,Korean Hroparts,TYPE-C-31-M-12,https://www.usb.org/sites/default/files/documents/usb_type-c.zip
+J2,1,Conn_01x04_Pin,PinHeader_1x04_P2.54mm_Vertical,,,
+J3,1,Conn_01x06_Pin,PinHeader_1x06_P2.54mm_Vertical,,,
+"R1,R2",2,5.1k,R_0603_1608Metric,,,
+"R3,R4",2,22,R_0603_1608Metric,,,
+"R5,R6,R7,R8",4,10k,R_0603_1608Metric,,,
+R9,1,330,R_0603_1608Metric,,,
+"SW1,SW2",2,SW_Push,SW_SPST_TS-1088-xR020,XUNPU,TS-1088-AR02016,
+U1,1,USBLC6,SOT-23-6,STMicroelectronics,USBLC6-2SC6,https://www.st.com/resource/en/datasheet/usblc6-2.pdf
+U2,1,AP2112K-3.3,SOT-23-5,Diodes Inc.,AP2112K-3.3TRG1,https://www.diodes.com/assets/Datasheets/AP2112.pdf
+U3,1,ESP32-C3-MINI-1,ESP32-C3-MINI-1,Espressif,ESP32-C3-MINI-1,https://www.espressif.com/sites/default/files/documentation/esp32-c3-mini-1_datasheet_en.pdf

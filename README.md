@@ -4,12 +4,11 @@ A minimal development board for the **ESP32-C3-MINI-1** module, designed in **Ki
 
 I built this as my first complete PCB design, from schematic to manufacturing files. My goal was to understand *why* each part of a microcontroller board is there, not just to copy a reference design.
 
-<!-- Add renders exported from KiCad: View → 3D Viewer → File → Export Current View as PNG -->
-| 3D render (top) | Layout |
+| 3D render | Layout |
 |---|---|
 | ![3D render](docs/images/render_top.png) | ![PCB layout](docs/images/layout.png) |
 
-![Schematic](docs/images/schematic.png)
+**Status:** design complete, DRC clean (0 violations, 0 unconnected pads, see [docs/drc-report.rpt](docs/drc-report.rpt)). Not fabricated yet.
 
 ## Specs
 
