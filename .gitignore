@@ -1,0 +1,15 @@
+# KiCad temporary and backup files
+*.lck
+~*.lck
+*-backups/
+.history/
+fp-info-cache
+*.kicad_prl
+*.bak
+_autosave-*
+\#auto_saved_files#
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
