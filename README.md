@@ -8,6 +8,10 @@ I built this as my first complete PCB design, from schematic to manufacturing fi
 |---|---|
 | ![3D render](docs/images/render_top.png) | ![PCB layout](docs/images/layout.png) |
 
+![Schematic](docs/images/schematic.png)
+
+Full schematic: [docs/schematic.pdf](docs/schematic.pdf)
+
 **Status:** design complete, DRC clean (0 violations, 0 unconnected pads, see [docs/drc-report.rpt](docs/drc-report.rpt)). Not fabricated yet.
 
 ## Specs
