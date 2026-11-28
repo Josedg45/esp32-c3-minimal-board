@@ -12,7 +12,7 @@ I built this as my first complete PCB design, from schematic to manufacturing fi
 
 Full schematic: [docs/schematic.pdf](docs/schematic.pdf)
 
-**Status:** design complete, DRC clean (0 violations, 0 unconnected pads, see [docs/drc-report.rpt](docs/drc-report.rpt)). Not fabricated yet.
+**Status:** design complete. ERC clean (0 errors, 0 warnings, see [docs/erc-report.rpt](docs/erc-report.rpt)) and DRC clean with PCBWay rules (0 violations, 0 unconnected pads, see [docs/drc-report.rpt](docs/drc-report.rpt)). Not fabricated yet.
 
 ## Specs
 
